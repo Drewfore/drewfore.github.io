@@ -1,0 +1,132 @@
+title: Andrew Jeffrey
+description: Personal portfolio and writing of Andrew Jeffrey.
+baseurl: ""
+url: "https://drewfore.github.io"
+
+# Author & Hero settings
+author:
+  name: Andrew Jeffrey
+  role: Software Developer & Designer
+  avatar: /assets/images/avatar.svg
+  hero_title: "Hey everyone, I’m Andrew Jeffrey"
+  hero_description: "I’m a developer and designer focused on building clean, fast web software, developer tools, and thoughtful digital products."
+  hero_image: /assets/images/hero.svg
+  bio: "Software developer and designer building clean, resilient web applications and tools."
+  email: hello@example.com
+
+# Optional newsletter form in Hero (leave action empty to show a Contact link instead)
+newsletter:
+  enabled: false
+  form_action: ""
+  placeholder: "Your email address..."
+  button_text: "Subscribe"
+
+# Contact form (Formspree endpoint, e.g. https://formspree.io/f/your-id)
+contact:
+  form_action: ""
+  description: "Have a project in mind or want to collaborate? Send a message below."
+
+# Navigation links
+navigation:
+  - title: Home
+    url: /
+  - title: About
+    url: /about/
+  - title: Work
+    url: /work/
+  - title: Writing
+    url: /blog/
+  - title: Contact
+    url: /contact/
+
+# Social links
+social:
+  - name: GitHub
+    icon: github
+    url: https://github.com/Drewfore
+  - name: LinkedIn
+    icon: linkedin
+    url: https://www.linkedin.com/
+  - name: X
+    icon: twitter
+    url: https://x.com/
+  - name: Email
+    icon: mail
+    url: mailto:hello@example.com
+
+# Section copy
+work_section:
+  title: Work
+  description: "Selected projects and experiments built with a focus on clarity, speed, and craft."
+  cta_text: "Show all works"
+
+writing_section:
+  title: Writing
+
+# Logos strip (set enabled: true to display)
+logos:
+  enabled: true
+  title: "Tools & technologies I work with"
+  items:
+    - name: TypeScript
+      url: https://www.typescriptlang.org/
+    - name: Python
+      url: https://www.python.org/
+    - name: React
+      url: https://react.dev/
+    - name: Node.js
+      url: https://nodejs.org/
+    - name: Jekyll
+      url: https://jekyllrb.com/
+    - name: GitHub
+      url: https://github.com/
+
+# Testimonials (set enabled: true to display)
+testimonials:
+  enabled: true
+  title: "Kind words"
+  items:
+    - name: Alex Morgan
+      role: Product Lead
+      quote: "Thoughtful architecture and an eye for detail. Delivered ahead of schedule with clean, maintainable code."
+    - name: Sam Taylor
+      role: Engineering Manager
+      quote: "Fast, reliable, and easy to collaborate with. Turned ambiguous requirements into a crisp, intuitive product."
+    - name: Jordan Lee
+      role: Founder
+      quote: "Brought both design sensibility and solid engineering execution to every part of the project."
+
+# Jekyll build settings (GitHub Pages compatible)
+markdown: kramdown
+permalink: /blog/:title/
+
+collections:
+  works:
+    output: true
+    permalink: /work/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "works"
+    values:
+      layout: "work"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+
+sass:
+  sass_dir: _sass
+  style: compressed
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

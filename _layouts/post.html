@@ -1,0 +1,47 @@
+---
+layout: default
+---
+<article class="container">
+  <div class="single-head single-head--narrow">
+    {% if page.tags.size > 0 %}
+      <div class="article-tags__box">
+        {% for tag in page.tags %}
+          <a href="{{ '/tags/?tag=' | append: tag | relative_url }}" class="article__tag">{{ tag }}</a>
+        {% endfor %}
+      </div>
+    {% endif %}
+    <h1 class="single-title">{{ page.title }}</h1>
+    <div class="single-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      {% assign words = content | number_of_words %}
+      <span>&middot; {{ words | divided_by: 200 | plus: 1 }} min read</span>
+    </div>
+  </div>
+
+  {% if page.image %}
+    <div class="single-cover single-cover--narrow">
+      <img src="{{ page.image | relative_url }}" alt="{{ page.title }}" class="zoomable" loading="lazy">
+    </div>
+  {% endif %}
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  <nav class="post-nav post-nav--narrow" aria-label="Post navigation">
+    {% if page.previous %}
+      <a class="post-nav__item" href="{{ page.previous.url | relative_url }}">
+        <span class="post-nav__label">&larr; Older</span>
+        <span class="post-nav__title">{{ page.previous.title }}</span>
+      </a>
+    {% else %}
+      <span></span>
+    {% endif %}
+    {% if page.next %}
+      <a class="post-nav__item post-nav__item--next" href="{{ page.next.url | relative_url }}">
+        <span class="post-nav__label">Newer &rarr;</span>
+        <span class="post-nav__title">{{ page.next.title }}</span>
+      </a>
+    {% endif %}
+  </nav>
+</article>

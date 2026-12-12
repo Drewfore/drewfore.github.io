@@ -1,0 +1,26 @@
+{% if site.testimonials.enabled %}
+<section class="section testimonials animate">
+  <div class="container">
+    <div class="section__info">
+      <h2 class="section__title">{{ site.testimonials.title }}</h2>
+    </div>
+
+    <div class="row testimonials__grid">
+      {% for item in site.testimonials.items %}
+        <div class="testimonial-item col col-4 col-d-6 col-t-12">
+          <div class="testimonial-content">
+            <div class="client-meta">
+              <div class="client-avatar-initial" aria-hidden="true">{{ item.name | slice: 0 }}</div>
+              <div class="client-info">
+                <h3 class="client-name">{{ item.name }}</h3>
+                <p class="client-designation">{{ item.role }}</p>
+              </div>
+            </div>
+            <p class="client-text">&ldquo;{{ item.quote }}&rdquo;</p>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}

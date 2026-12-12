@@ -1,0 +1,61 @@
+---
+layout: default
+---
+<article class="container">
+  <div class="single-head">
+    {% if page.category %}
+      <div class="work__category">{{ page.category }}</div>
+    {% endif %}
+    <h1 class="single-title">{{ page.title }}</h1>
+    {% if page.description %}
+      <p class="single-description">{{ page.description }}</p>
+    {% endif %}
+    {% if page.live_url or page.repo_url %}
+      <div class="single-actions">
+        {% if page.live_url %}
+          <a href="{{ page.live_url }}" class="button button--primary" target="_blank" rel="noopener noreferrer">Live preview</a>
+        {% endif %}
+        {% if page.repo_url %}
+          <a href="{{ page.repo_url }}" class="button button--secondary" target="_blank" rel="noopener noreferrer">Source code</a>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+
+  {% if page.image %}
+    <div class="single-cover">
+      <img src="{{ page.image | relative_url }}" alt="{{ page.title }}" class="zoomable" loading="lazy">
+    </div>
+  {% endif %}
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  {% assign works = site.works | sort: 'date' %}
+  {% for item in works %}
+    {% if item.url == page.url %}
+      {% assign prev_index = forloop.index0 | minus: 1 %}
+      {% assign next_index = forloop.index0 | plus: 1 %}
+    {% endif %}
+  {% endfor %}
+
+  <nav class="post-nav" aria-label="Project navigation">
+    {% if prev_index >= 0 %}
+      {% assign prev_work = works[prev_index] %}
+      <a class="post-nav__item" href="{{ prev_work.url | relative_url }}">
+        <span class="post-nav__label">&larr; Previous work</span>
+        <span class="post-nav__title">{{ prev_work.title }}</span>
+      </a>
+    {% else %}
+      <span></span>
+    {% endif %}
+    {% if next_index < works.size %}
+      {% assign next_work = works[next_index] %}
+      <a class="post-nav__item post-nav__item--next" href="{{ next_work.url | relative_url }}">
+        <span class="post-nav__label">Next work &rarr;</span>
+        <span class="post-nav__title">{{ next_work.title }}</span>
+      </a>
+    {% endif %}
+  </nav>
+</article>

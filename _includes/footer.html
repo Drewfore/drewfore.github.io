@@ -1,0 +1,21 @@
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="container">
+      <div class="footer__author">
+        <div class="footer__author-info">
+          <h3 class="footer__author-name">{{ site.author.name }}</h3>
+          <div class="social">
+            {% include social-icons.html %}
+          </div>
+          <p class="footer__author-bio">{{ site.author.bio }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="copyright">
+      <span>{{ site.time | date: '%Y' }} &copy; <a href="{{ '/' | relative_url }}">{{ site.title }}</a>. Built with <a href="https://jekyllrb.com/" target="_blank" rel="noopener noreferrer">Jekyll</a>.</span>
+    </div>
+  </div>
+</footer>

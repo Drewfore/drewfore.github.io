@@ -1,21 +1,24 @@
 # drewfore.github.io
 
-A plain, minimal personal portfolio site built with static HTML, CSS, and a few lines of JavaScript.
+A GitHub Pages Jekyll portfolio inspired by the Akio layout and design system: asymmetric hero, Works showcase collection, Testimonials, Writing blog with tag filtering, and light/dark mode (`Rubik` typography, `#4d41e0` light accent, `#2a757f` dark accent).
 
-## Files
+## Structure
 
-- `index.html` — Page structure and content
-- `styles.css` — Layout, typography, and automatic light/dark colors
-- `script.js` — Theme toggle and current footer year
+- `_config.yml` — Site title, author details, navigation, social links, logos, testimonials, and collections
+- `_layouts/` — `default`, `page`, `work`, and `post` templates
+- `_includes/` — Modular sections (`hero`, `logos`, `works-section`, `testimonials`, `writing-section`, `header`, `footer`)
+- `_sass/` — SCSS partials (`_variables`, `_base`, `_header`, `_sections`) compiled by `assets/css/main.scss`
+- `_works/` — Portfolio projects rendered at `/work/<slug>/`
+- `_posts/` — Blog articles rendered at `/blog/<slug>/`
+- `assets/js/main.js` — Vanilla JS theme switcher, mobile menu, scroll reveal, back-to-top button, and image zoom
 
 ## Customize
 
-Edit `index.html` directly to update the intro text, project list, experience rows, and links (`hello@example.com`, LinkedIn, GitHub).
+1. Update your bio, links, logos, and testimonials in `_config.yml`.
+2. Replace placeholder SVGs in `assets/images/` with your own photos/screenshots.
+3. Add or edit Markdown files in `_works/` and `_posts/`.
+4. Set `contact.form_action` in `_config.yml` to your Formspree URL to enable the `/contact/` form.
 
-## Local Preview
+## Deploy on GitHub Pages
 
-```bash
-python3 -m http.server 8000
-```
-
-Open `http://localhost:8000`.
+Push to your `master` (or `main`) branch on GitHub (`Drewfore/drewfore.github.io`). GitHub Pages builds Jekyll sites automatically without any extra CI workflow.
