@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
-  <rect width="640" height="480" fill="#e6f2f3"/>
-  <rect x="120" y="120" width="400" height="240" rx="20" fill="#2a757f"/>
-  <rect x="165" y="175" width="210" height="22" rx="6" fill="#ffffff" opacity="0.9"/>
-  <rect x="165" y="218" width="300" height="14" rx="4" fill="#ffffff" opacity="0.5"/>
-</svg>
