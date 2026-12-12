@@ -1,19 +1,16 @@
 # drewfore.github.io
 
-A simple, minimal personal portfolio site built with plain HTML, CSS, and vanilla JavaScript — zero build tools required and ready for GitHub Pages.
+A plain, minimal personal portfolio site built with static HTML, CSS, and a few lines of JavaScript.
 
 ## Files
 
-- `index.html` — Semantic page structure and content
-- `styles.css` — Minimal editorial styling, light/dark theme variables, responsive & print styles
-- `script.js` — Theme toggle persistence, copy-email action, and current-year footer update
+- `index.html` — Page structure and content
+- `styles.css` — Layout, typography, and automatic light/dark colors
+- `script.js` — Theme toggle and current footer year
 
-## Quick Customization
+## Customize
 
-1. **Bio & Intro**: Edit the `#about` section in `index.html`.
-2. **Projects**: Replace the starter cards in `#projects` with your real projects, tags, and links.
-3. **Experience**: Update the roles, companies, and dates in `#experience`.
-4. **Contact**: Replace `hello@example.com` (in both the `mailto:` link and the `data-email` attribute on `#copy-email`) and update the social links in `#contact`.
+Edit `index.html` directly to update the intro text, project list, experience rows, and links (`hello@example.com`, LinkedIn, GitHub).
 
 ## Local Preview
 
@@ -21,4 +18,4 @@ A simple, minimal personal portfolio site built with plain HTML, CSS, and vanill
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000` in your browser.
+Open `http://localhost:8000`.
