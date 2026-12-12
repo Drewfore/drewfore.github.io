@@ -1,17 +1,17 @@
 ---
-title: Project Four
+title: Field Asset Capture Workflow
 date: 2025-07-22
-category: Data & Visualization
+category: Mobile & Field GIS
 image: /assets/images/work-4.svg
-description: Interactive charting and reporting dashboard built for clarity on desktop and mobile.
+description: Offline-first field inspection workflow syncing asset conditions directly back to central spatial tables.
 repo_url: https://github.com/Drewfore
 ---
 
 ## Overview
 
-Explain how data is ingested, transformed, and visualized in this project.
+Explain how field crews capture, validate, and synchronize spatial observations in low-connectivity environments.
 
 ## Highlights
 
-- Responsive SVG visualizations with crisp typography.
-- Fast client-side filtering and state management.
+- Configured offline basemaps, domain constraints, and photo attachments for field devices.
+- Automated QA checks and change notifications upon synchronization.

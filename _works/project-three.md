@@ -1,17 +1,18 @@
 ---
-title: Project Three
+title: Enterprise Spatial Data Migration
 date: 2025-11-05
-category: Design System
+category: Geospatial Architecture
 image: /assets/images/work-3.svg
-description: A modular component library and token system supporting light and dark themes.
+description: Consolidated siloed desktop GIS files into a governed PostgreSQL/PostGIS spatial warehouse.
 repo_url: https://github.com/Drewfore
 ---
 
 ## Overview
 
-Document the design tokens, layout primitives, and component architecture used in this project.
+Document a spatial database consolidation, architecture review, or platform modernization engagement.
 
 ## Highlights
 
-- Unified spacing, color, and typography tokens via CSS custom properties.
-- Consistent focus rings and reduced-motion support.
+- Audited schemas, coordinate reference systems, and topology rules across legacy datasets.
+- Built repeatable validation and ETL checks using Python and OGR/GDAL.
+- Enabled multi-user editing alongside OGC API Features and GeoServer endpoints.

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Writing
-description: Notes on software engineering, design, and building for the web.
+description: Notes on spatial architecture, GIS platforms, and geospatial data engineering.
 permalink: /blog/
 ---
 

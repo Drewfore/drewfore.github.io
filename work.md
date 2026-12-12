@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Work
-description: Selected projects, tools, and case studies.
+description: Selected geospatial architecture, web mapping, and spatial data engagements.
 permalink: /work/
 ---
 

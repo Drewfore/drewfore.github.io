@@ -1,18 +1,18 @@
 ---
-title: Project One
+title: Regional Parcel & Zoning Portal
 date: 2026-04-10
-category: Web Application
+category: Web GIS
 image: /assets/images/work-1.svg
-description: A fast web app built with clean APIs and a responsive, accessible interface.
+description: Interactive vector-tile mapping portal built to streamline public planning and parcel lookups.
 repo_url: https://github.com/Drewfore
 ---
 
 ## Overview
 
-Replace this case study with details about your project: what problem you set out to solve, the technical stack, and the final result.
+Replace this sample case study with a real engagement—covering the spatial requirements, architecture decisions, and delivery outcomes.
 
-## Highlights
+## Approach
 
-- Designed and implemented the core frontend and API layer.
-- Focused on low latency, keyboard accessibility, and clean error handling.
-- Deployed with automated CI checks.
+- Published high-performance vector tiles backed by PostGIS and automated nightly data refreshes.
+- Designed a clean MapLibre interface supporting address search, layer toggles, and printable site reports.
+- Reduced server load and improved mobile responsiveness for field and office users.
