@@ -1,19 +1,19 @@
 ---
 layout: page
 title: About
-description: Background, experience, and how I work.
+description: Background, spatial consulting focus, and experience.
 permalink: /about/
 ---
 
-I'm Andrew Jeffrey, a software developer and designer focused on building clean, resilient web applications and developer tools.
+I'm Andrew Jeffrey, a spatial technology consultant working with organizations to design, modernize, and deliver location intelligence and geospatial systems.
 
 ## Experience
 
-- **Role Title, Company Name** (2024 – Present) — Describe your current work, key projects, and technical focus.
-- **Software Developer, Previous Company** (2022 – 2024) — Describe earlier engineering responsibilities and achievements.
+- **Spatial Technology Consultant** (2024 – Present) — Advising public and private sector teams on enterprise GIS strategy, cloud-native spatial data pipelines, and web mapping delivery.
+- **Senior GIS / Spatial Systems Specialist** (2022 – 2024) — Designed spatial databases, automated ETL workflows, and deployed operational mapping applications across asset and environmental teams.
 
-## Skills & Focus
+## Areas of Focus
 
-- **Frontend:** HTML, CSS/SCSS, TypeScript, React, accessibility, and responsive design systems.
-- **Backend & Tooling:** Python, Node.js, REST/GraphQL APIs, CLI tools, and CI/CD automation.
-- **Publishing:** Jekyll, static site architecture, and performance optimization.
+- **Spatial Architecture & Strategy:** Enterprise GIS roadmaps, open-source and commercial platform integration, and spatial data governance.
+- **Geospatial Data Engineering:** PostGIS modeling, automated spatial ETL, Cloud Optimized GeoTIFFs (COG), GeoParquet, and vector tile pipelines.
+- **Web Mapping & Field Workflows:** Interactive mapping portals with MapLibre/Leaflet, OGC API services, and mobile field capture integrations.

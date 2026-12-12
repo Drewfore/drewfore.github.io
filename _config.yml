@@ -1,17 +1,17 @@
 title: Andrew Jeffrey
-description: Personal portfolio and writing of Andrew Jeffrey.
+description: Portfolio and writing of Andrew Jeffrey, Spatial Technology Consultant.
 baseurl: ""
 url: "https://drewfore.github.io"
 
 # Author & Hero settings
 author:
   name: Andrew Jeffrey
-  role: Software Developer & Designer
+  role: Spatial Technology Consultant
   avatar: /assets/images/avatar.svg
   hero_title: "Hey everyone, I’m Andrew Jeffrey"
-  hero_description: "I’m a developer and designer focused on building clean, fast web software, developer tools, and thoughtful digital products."
+  hero_description: "I’m a spatial technology consultant helping organizations design modern GIS architectures, cloud-native geospatial pipelines, and interactive mapping platforms."
   hero_image: /assets/images/hero.svg
-  bio: "Software developer and designer building clean, resilient web applications and tools."
+  bio: "Spatial technology consultant specializing in enterprise GIS, spatial data infrastructure, and web mapping."
   email: hello@example.com
 
 # Optional newsletter form in Hero (leave action empty to show a Contact link instead)
@@ -24,7 +24,7 @@ newsletter:
 # Contact form (Formspree endpoint, e.g. https://formspree.io/f/your-id)
 contact:
   form_action: ""
-  description: "Have a project in mind or want to collaborate? Send a message below."
+  description: "Looking for spatial strategy, GIS architecture, or geospatial data engineering support? Send a message below."
 
 # Navigation links
 navigation:
@@ -57,7 +57,7 @@ social:
 # Section copy
 work_section:
   title: Work
-  description: "Selected projects and experiments built with a focus on clarity, speed, and craft."
+  description: "Selected geospatial projects, spatial data platforms, and advisory engagements."
   cta_text: "Show all works"
 
 writing_section:
@@ -66,35 +66,35 @@ writing_section:
 # Logos strip (set enabled: true to display)
 logos:
   enabled: true
-  title: "Tools & technologies I work with"
+  title: "Platforms & spatial technologies I work with"
   items:
-    - name: TypeScript
-      url: https://www.typescriptlang.org/
-    - name: Python
-      url: https://www.python.org/
-    - name: React
-      url: https://react.dev/
-    - name: Node.js
-      url: https://nodejs.org/
-    - name: Jekyll
-      url: https://jekyllrb.com/
-    - name: GitHub
-      url: https://github.com/
+    - name: QGIS
+      url: https://qgis.org/
+    - name: PostGIS
+      url: https://postgis.net/
+    - name: GDAL
+      url: https://gdal.org/
+    - name: ArcGIS
+      url: https://www.esri.com/
+    - name: GeoServer
+      url: https://geoserver.org/
+    - name: MapLibre
+      url: https://maplibre.org/
 
 # Testimonials (set enabled: true to display)
 testimonials:
   enabled: true
-  title: "Kind words"
+  title: "Clients"
   items:
     - name: Alex Morgan
-      role: Product Lead
-      quote: "Thoughtful architecture and an eye for detail. Delivered ahead of schedule with clean, maintainable code."
+      role: GIS Program Lead
+      quote: "Brought clear architectural direction to our spatial data migration and modernized our entire mapping workflow."
     - name: Sam Taylor
-      role: Engineering Manager
-      quote: "Fast, reliable, and easy to collaborate with. Turned ambiguous requirements into a crisp, intuitive product."
+      role: Infrastructure Director
+      quote: "Translated complex asset and location requirements into a fast, reliable spatial platform our field teams actually enjoy using."
     - name: Jordan Lee
-      role: Founder
-      quote: "Brought both design sensibility and solid engineering execution to every part of the project."
+      role: Head of Data & Analytics
+      quote: "Deep practical knowledge of both enterprise GIS and cloud-native geospatial tooling—delivered cleanly and on schedule."
 
 # Jekyll build settings (GitHub Pages compatible)
 markdown: kramdown
