@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andrew Jeffrey — Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Andrew Jeffrey — building simple, thoughtful, and resilient software and digital products."
+  />
+  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111111'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fafafa' font-family='system-ui,-apple-system,sans-serif' font-size='26' font-weight='600'%3EAJ%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = stored === "light" || stored === "dark" ? stored : prefersDark ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Andrew Jeffrey home">Andrew Jeffrey</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <!-- Hero / About -->
+    <section id="about" class="hero section">
+      <p class="status-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        Open to interesting projects &amp; collaborations
+      </p>
+      <h1 class="hero-title">
+        Building clear, reliable software and thoughtful digital experiences.
+      </h1>
+      <p class="hero-lead">
+        I&rsquo;m Andrew Jeffrey, a software developer and creative technologist focused on clean architecture, fast interfaces, and practical tools that get out of the user&rsquo;s way.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View selected work</a>
+        <a href="#contact" class="btn btn-secondary">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- Selected Projects (customize titles, descriptions, and links below) -->
+    <section id="projects" class="section">
+      <div class="section-header">
+        <h2>Selected Projects</h2>
+        <a href="https://github.com/Drewfore" target="_blank" rel="noopener noreferrer" class="section-link">
+          GitHub &rarr;
+        </a>
+      </div>
+
+      <div class="project-list">
+        <article class="project-card">
+          <div class="project-top">
+            <h3>
+              <a href="https://github.com/Drewfore" target="_blank" rel="noopener noreferrer">
+                Project One
+              </a>
+            </h3>
+            <span class="project-year">2026</span>
+          </div>
+          <p class="project-desc">
+            A concise description of the problem this project solves, the technical approach, and the measurable outcome or key capability.
+          </p>
+          <div class="project-footer">
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>TypeScript</li>
+              <li>Web</li>
+              <li>API</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Drewfore" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3>
+              <a href="https://github.com/Drewfore" target="_blank" rel="noopener noreferrer">
+                Project Two
+              </a>
+            </h3>
+            <span class="project-year">2025</span>
+          </div>
+          <p class="project-desc">
+            A lightweight CLI or developer tool designed to streamline workflows, automate repetitive checks, and keep teams moving fast.
+          </p>
+          <div class="project-footer">
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>Python</li>
+              <li>CLI</li>
+              <li>Automation</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Drewfore" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3>
+              <a href="https://github.com/Drewfore" target="_blank" rel="noopener noreferrer">
+                Project Three
+              </a>
+            </h3>
+            <span class="project-year">2024</span>
+          </div>
+          <p class="project-desc">
+            An interactive web experiment exploring responsive typography, accessible motion, and zero-dependency client architecture.
+          </p>
+          <div class="project-footer">
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>HTML / CSS</li>
+              <li>JavaScript</li>
+              <li>Design Systems</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Drewfore" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience (customize roles, companies, and dates below) -->
+    <section id="experience" class="section">
+      <div class="section-header">
+        <h2>Experience</h2>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline-item">
+          <div class="timeline-date">2024 &mdash; Present</div>
+          <div class="timeline-content">
+            <h3>Role Title &middot; <span class="company">Company Name</span></h3>
+            <p>
+              Led design and engineering of core user-facing features, improved performance, and collaborated across product and engineering teams.
+            </p>
+          </div>
+        </li>
+
+        <li class="timeline-item">
+          <div class="timeline-date">2022 &mdash; 2024</div>
+          <div class="timeline-content">
+            <h3>Software Developer &middot; <span class="company">Previous Company</span></h3>
+            <p>
+              Built and maintained web applications, internal tooling, and automated testing pipelines with a focus on reliability and maintainability.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Focus Areas -->
+    <section id="capabilities" class="section">
+      <div class="section-header">
+        <h2>Focus</h2>
+      </div>
+      <div class="focus-grid">
+        <div class="focus-item">
+          <h3>Engineering</h3>
+          <p>Frontend &amp; full-stack web apps, clean APIs, tooling, and performance optimization.</p>
+        </div>
+        <div class="focus-item">
+          <h3>Interface Design</h3>
+          <p>Minimal, accessible UI systems with clear hierarchy and responsive layouts.</p>
+        </div>
+        <div class="focus-item">
+          <h3>Prototyping</h3>
+          <p>Turning rough ideas into working software quickly to test and validate direction.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+      <div class="section-header">
+        <h2>Contact</h2>
+      </div>
+      <p class="contact-copy">
+        Have a project in mind, a question, or just want to connect? Feel free to reach out directly.
+      </p>
+      <div class="contact-actions">
+        <a href="mailto:hello@example.com" class="btn btn-primary" id="email-link">hello@example.com</a>
+        <button type="button" class="btn btn-secondary" id="copy-email" data-email="hello@example.com">
+          Copy email
+        </button>
+      </div>
+      <ul class="social-links" aria-label="Social links">
+        <li>
+          <a href="https://github.com/Drewfore" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Andrew Jeffrey</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
